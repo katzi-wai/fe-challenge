@@ -24,7 +24,9 @@
     "@electron-toolkit/preload": "^3.0.1",
     "@electron-toolkit/utils": "^4.0.0",
     "better-sqlite3": "^11.9.1",
-    "electron-store": "^10.0.1"
+    "electron-store": "^10.0.1",
+    "react-confetti": "^6.4.0",
+    "use-sound": "^5.0.0"
   },
   "devDependencies": {
     "@electron-toolkit/eslint-config-prettier": "^3.0.0",

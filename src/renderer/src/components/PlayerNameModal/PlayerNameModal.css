@@ -1,0 +1,226 @@
+/* Player Name Modal Specific Styles */
+.player-name-content {
+  text-align: center;
+}
+
+.welcome-message {
+  font-size: 1rem;
+  color: #495057;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.player-name-form {
+  margin-bottom: 20px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 0.9rem;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  background: white;
+  box-sizing: border-box;
+  min-height: 44px;
+  touch-action: manipulation;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.input-group input.error {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+}
+
+.error-message {
+  display: block;
+  color: #dc3545;
+  font-size: 0.85rem;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.start-button {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  touch-action: manipulation;
+}
+
+.start-button:hover {
+  background: linear-gradient(135deg, #218838 0%, #1ea388 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(40, 167, 69, 0.4);
+}
+
+.start-button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(40, 167, 69, 0.3);
+}
+
+.cancel-button {
+  background: linear-gradient(135deg, #6c757d 0%, #5a6268 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(108, 117, 125, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  touch-action: manipulation;
+}
+
+.cancel-button:hover {
+  background: linear-gradient(135deg, #5a6268 0%, #495057 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(108, 117, 125, 0.4);
+}
+
+.cancel-button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(108, 117, 125, 0.3);
+}
+
+.game-info {
+  background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%);
+  border: 1px solid #bbdefb;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-top: 16px;
+}
+
+.game-info p {
+  margin: 0;
+  color: #1565c0;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Mobile-First Responsive Design */
+@media (max-width: 768px) {
+  .welcome-message {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+  }
+
+  .input-group {
+    margin-bottom: 24px;
+  }
+
+  .input-group label {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+
+  .input-group input {
+    padding: 14px 16px;
+    font-size: 1.1rem;
+    min-height: 48px;
+  }
+
+  .error-message {
+    font-size: 0.9rem;
+    margin-top: 8px;
+  }
+
+  .modal-buttons {
+    gap: 16px;
+  }
+
+  .start-button,
+  .cancel-button {
+    padding: 14px 28px;
+    font-size: 1.1rem;
+    min-height: 48px;
+  }
+
+  .game-info {
+    padding: 16px 20px;
+    margin-top: 20px;
+  }
+
+  .game-info p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .welcome-message {
+    font-size: 1.2rem;
+    line-height: 1.4;
+  }
+
+  .input-group input {
+    padding: 16px;
+    font-size: 1.2rem;
+    min-height: 52px;
+  }
+
+  .modal-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .start-button,
+  .cancel-button {
+    width: 100%;
+    padding: 16px 24px;
+    font-size: 1.2rem;
+    min-height: 52px;
+  }
+
+  .game-info {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .game-info p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+}

@@ -1,0 +1,333 @@
+/* Winnings Modal Specific Styles */
+.winnings-content {
+  color: #495057;
+}
+
+.game-info-section {
+  margin-bottom: 32px;
+}
+
+.game-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 12px;
+  border: 2px solid #dee2e6;
+  transition: all 0.2s ease;
+}
+
+.stat-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  border-color: #adb5bd;
+}
+
+.stat-icon {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #6c757d;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.combinations-section {
+  margin-bottom: 32px;
+}
+
+.combinations-section h3 {
+  margin: 0 0 20px 0;
+  color: #2c3e50;
+  font-size: 1.3rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.combinations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.combination-row {
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  gap: 16px;
+  align-items: center;
+  padding: 16px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border-radius: 12px;
+  border: 2px solid #e9ecef;
+  transition: all 0.2s ease;
+}
+
+.combination-row:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-color: #adb5bd;
+}
+
+.combination-row.jackpot {
+  background: linear-gradient(135deg, #fff3cd 0%, #ffeeba 100%);
+  border-color: #f0ad4e;
+  box-shadow: 0 4px 16px rgba(240, 173, 78, 0.2);
+}
+
+.combination-row.no-win {
+  background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+  border-color: #dc3545;
+  opacity: 0.8;
+}
+
+.combination-symbols {
+  font-size: 2rem;
+  text-align: center;
+  line-height: 1;
+}
+
+.combination-details {
+  flex: 1;
+}
+
+.combination-name {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #2c3e50;
+  margin-bottom: 4px;
+}
+
+.combination-description {
+  font-size: 0.85rem;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.combination-payout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.payout-amount {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #28a745;
+  line-height: 1;
+}
+
+.combination-row.jackpot .payout-amount {
+  color: #e67e22;
+  font-size: 1.6rem;
+}
+
+.combination-row.no-win .payout-amount {
+  color: #dc3545;
+}
+
+.payout-label {
+  font-size: 0.8rem;
+  color: #6c757d;
+  font-weight: 600;
+}
+
+.tips-section h3 {
+  margin: 0 0 16px 0;
+  color: #2c3e50;
+  font-size: 1.2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tips-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tips-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%);
+  border-radius: 8px;
+  border: 1px solid #bbdefb;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.modal-actions {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.got-it-button {
+  background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+  min-height: 44px;
+  touch-action: manipulation;
+}
+
+.got-it-button:hover {
+  background: linear-gradient(135deg, #0056b3 0%, #004085 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 123, 255, 0.4);
+}
+
+.got-it-button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+
+/* Mobile-First Responsive Design */
+/* @media (max-width: 768px) {
+  .game-info-section {
+    margin-bottom: 24px;
+  }
+  
+  .combinations-section {
+    margin-bottom: 24px;
+  }
+  
+  .combination-row {
+    grid-template-columns: 70px 1fr auto;
+    gap: 12px;
+    padding: 12px;
+  }
+  
+  .combination-symbols {
+    font-size: 1.5rem;
+  }
+  
+  .combination-name {
+    font-size: 0.9rem;
+  }
+  
+  .combination-description {
+    font-size: 0.8rem;
+  }
+  
+  .payout-amount {
+    font-size: 1.2rem;
+  }
+  
+  .combination-row.jackpot .payout-amount {
+    font-size: 1.3rem;
+  }
+  
+  .got-it-button {
+    width: 100%;
+    max-width: 300px;
+    padding: 14px 24px;
+    font-size: 1.1rem;
+    min-height: 48px;
+  }
+}
+
+@media (max-width: 480px) {
+  .game-info-section {
+    margin-bottom: 20px;
+  }
+  
+  .combinations-section {
+    margin-bottom: 20px;
+  }
+  
+  .game-stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .stat-item {
+    padding: 12px;
+  }
+  
+  .stat-icon {
+    font-size: 1.8rem;
+  }
+  
+  .stat-label {
+    font-size: 0.85rem;
+  }
+  
+  .stat-value {
+    font-size: 1.3rem;
+  }
+  
+  .combination-row {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 12px;
+    padding: 16px 12px;
+  }
+  
+  .combination-symbols {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+  }
+  
+  .combination-details {
+    margin-bottom: 8px;
+  }
+  
+  .combination-name {
+    font-size: 1rem;
+    margin-bottom: 4px;
+  }
+  
+  .combination-description {
+    font-size: 0.85rem;
+  }
+  
+  .combination-payout {
+    margin-top: 8px;
+  }
+  
+  .payout-amount {
+    font-size: 1.4rem;
+  }
+  
+  .combination-row.jackpot .payout-amount {
+    font-size: 1.6rem;
+  }
+  
+  .got-it-button {
+    width: 100%;
+    padding: 16px 24px;
+    font-size: 1.2rem;
+    min-height: 52px;
+  }
+} */

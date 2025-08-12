@@ -1,0 +1,32 @@
+.leaderboard-button {
+  background: linear-gradient(45deg, #ffd700, #ffb347);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  color: #333;
+  font-size: 0.9em;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(255, 215, 0, 0.3);
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 10px;
+}
+
+.leaderboard-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+  background: linear-gradient(45deg, #ffed4e, #ffc947);
+}
+
+.leaderboard-button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .leaderboard-button {
+    font-size: 0.8em;
+    padding: 8px 16px;
+  }
+}

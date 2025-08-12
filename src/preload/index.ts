@@ -1,15 +1,43 @@
 import { contextBridge, ipcRenderer } from 'electron'
 import { electronAPI } from '@electron-toolkit/preload'
 
+interface Player {
+  player_id: number
+  name: string
+  created_at: string
+  highest_balance: number
+  total_spins: number
+}
+
+interface LeaderboardEntry {
+  name: string
+  highest_balance: number
+  total_spins: number
+}
+
+interface GameResult {
+  gameId: number
+}
+
+interface SpinResult {
+  spinId: number
+}
+
 const api = {
-  getOrCreatePlayer: (playerName: string) => ipcRenderer.invoke('get-or-create-player', playerName),
-  startGame: (playerId: number, startingBalance: number) =>
+  getOrCreatePlayer: (playerName: string): Promise<Player> =>
+    ipcRenderer.invoke('get-or-create-player', playerName),
+  startGame: (playerId: number, startingBalance: number): Promise<GameResult> =>
     ipcRenderer.invoke('start-game', playerId, startingBalance),
-  endGame: (gameId: number, endingBalance: number) =>
+  endGame: (gameId: number, endingBalance: number): Promise<void> =>
     ipcRenderer.invoke('end-game', gameId, endingBalance),
-  recordSpin: (gameId: number, symbols: string, betAmount: number, winAmount: number) =>
+  recordSpin: (
+    gameId: number,
+    symbols: string,
+    betAmount: number,
+    winAmount: number
+  ): Promise<SpinResult> =>
     ipcRenderer.invoke('record-spin', gameId, symbols, betAmount, winAmount),
-  getLeaderboard: () => ipcRenderer.invoke('get-leaderboard')
+  getLeaderboard: (): Promise<LeaderboardEntry[]> => ipcRenderer.invoke('get-leaderboard')
 }
 
 // Use `contextBridge` APIs to expose Electron APIs to
